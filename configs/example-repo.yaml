@@ -1,0 +1,31 @@
+# Example repo config for LocalLLM indexing.
+# Copy to configs/<repo-name>.yaml and edit values for your environment.
+
+repo_name: my-repo
+repo_path: /absolute/path/to/your/repo
+
+# Optional overrides (defaults are applied if omitted)
+extensions: [.py, .ts, .js, .tsx, .go, .rs, .md, .yaml, .toml, .sh]
+max_file_size: 100000
+exclude_dirs:
+  - node_modules
+  - .git
+  - .venv
+  - venv
+  - dist
+  - build
+  - coverage
+  - .idea
+  - .vscode
+
+# Optional Confluence pages
+# confluence:
+#   instance: dc   # dc or cloud
+#   pages:
+#     - url: https://collab.yourcompanyname.net/pages/viewpage.action?pageId=12345
+#       recursive: true
+#     - id: "67890"
+
+# Optional model overrides
+model: qwen3-coder:30b
+embedding_model: nomic-embed-text

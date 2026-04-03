@@ -1,0 +1,14 @@
+# Environment
+.env
+.venv/
+__pycache__/
+
+# ChromaDB storage
+chroma_data/
+
+# Local repo configs (keep personal paths/tokens out of git)
+configs/*.yaml
+!configs/example-repo.yaml
+
+# OS
+.DS_Store
